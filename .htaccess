@@ -1,0 +1,19 @@
+RewriteEngine On
+
+# Domínio canônico: www -> sem www
+RewriteCond %{HTTP_HOST} ^www\.virtualprojetosengenharia\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://virtualprojetosengenharia.com.br/$1 [R=301,L]
+
+# /index.html -> /
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Página Sobre removida (2026-10-02)
+RewriteRule ^sobre\.html$ / [R=301,L]
+
+ErrorDocument 404 /404.html
+
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"

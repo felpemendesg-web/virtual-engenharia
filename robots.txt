@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /design-system.html
 
-Sitemap: https://virtualengenharia.com.br/sitemap.xml
+Sitemap: https://virtualprojetosengenharia.com.br/sitemap.xml

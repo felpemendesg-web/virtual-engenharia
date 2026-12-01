@@ -653,7 +653,7 @@ hr.div{border:none;height:1px;background:var(--border);margin:64px 0}
 @media(min-width: 769px) {
   .timeline {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 24px;
     padding-bottom: 40px;
   }
