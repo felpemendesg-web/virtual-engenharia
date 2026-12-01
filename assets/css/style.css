@@ -2,6 +2,7 @@
    TOKENS — Virtual Engenharia · Cream Mode
    ============================================= */
 :root {
+  color-scheme: only light; /* impede o modo noturno do celular de escurecer o site (logo some no fundo escuro) */
   /* CREAM PALETTE */
   --bg:         #ECEDE6;    /* fundo principal */
   --bg-white:   #FAFAF8;    /* branco levemente quente */
