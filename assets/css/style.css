@@ -676,3 +676,12 @@ hr.div{border:none;height:1px;background:var(--border);margin:64px 0}
     top: 10px;
   }
 }
+
+/* ---- MODO NOTURNO DO CELULAR ----
+   O site é sempre claro. O Samsung Internet só deixa de escurecer a página à força
+   quando o CSS declara tratar o modo escuro; este bloco faz isso mantendo as cores claras
+   (sem ele, a logo escura some sobre o fundo escurecido). */
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: only light; }
+  html, body { background-color: var(--bg); color: var(--ink); }
+}
